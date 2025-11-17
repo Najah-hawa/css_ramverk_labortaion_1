@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body> 
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">  <!--navbar-expand-lg: blir till dropdown meny vid mindre än large storlek på skärmen -->
+                                                               <!--navbar-dark: text på vitt färg, bg-darkbg-dark: backgrund på dark färg.--> 
+   <div class="container-fluid">  <!--tar denna continer hela bred av ssidan utan margin eller padding-->
+    <a class="navbar-brand ms-3" href="index.html">CSS_ramverk</a>  <!--navbar-brand: klass för project namn-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>  <!--navbar-toggler, navbar-toggler-icon: button för att öppna eller stänga meny. används med Collapse plugin.-->
+    </button>
+  <div class="collapse navbar-collapse" id="navbarSupportedContent" > <!--collapse: bunden till knappen navbar-toggler. gör att menyen visas när man klickar på öppna knappen.  -->
+                                                                       <!--navbar-collapse används för dropdown meny och med klassen collapse och är bunden till navbar toggler "knappen för att öppna och stänga menyen"  -->
+                                                                       <!--navbarSupportedContent: används av button navbar-toggler för att visas eller dölja meny.  -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">  <!--navbar-nav:lista på ul för navigering, me :margin end, mb-2 mb-lg-0 margin bottom för små och stora skärmar -->
+        <li class="nav-item"> <a class="nav-link" aria-current="page" href="index.html">Home</a>  </li> <!--klass för li element inom menyen--> 
+        <li class="nav-item"> <a class="nav-link active text-primary" aria-current="page" href="./bootstrap.html">Bootstrap</a> <!-- active visa man surfar på denna sida och länken förg ändras -->  </li>
+        <li class="nav-item"> <a class="nav-link" aria-current="page" href="Tailwid.html">Tailwid</a> </li>
+        <li class="nav-item"> <a class="nav-link" aria-current="page" href="#">Publicering</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+ <div class="container mt-5">   <!--denna continer ger lite padding och margin -->
+  <div class="row justify-content-center col-lg-10">  <!--row för att skapa  rader inom grid, justify.. för att ceentera hela innehåll idenna div, vid large skärmar tar 10/12 col-->
+  
+      <!-- presentation del-->
+      <div class="text-center mb-4"> <!-- centera heela texten i denna dev med margin bottom -->
+        <h2 class="mb-4 text-primary fw-bold">Om Bootstrap</h2> <!--design för h2 med margin bottom, blåfärg och font weight-->
+        <p class="fs-5 mb-4"> 
+          <strong>Bootstrap</strong> är ett populärt CSS-ramverk som hjälper utvecklare 
+          att skapa moderna och responsiva webbplatser snabbt och enkelt. 
+          Det innehåller färdiga komponenter som navigering, formulär, tabeller och knappar.
+        </p>
+        <a href="https://getbootstrap.com" target="_blank" class="btn btn-outline-primary btn-sm mb-4">  <!--ger link som btn och ger den style med outline och färg-->
+          Besök officiella webbplatsen
+        </a>
+      </div>
+
+      <!-- utvärdering av ramverket del--> 
+      <div class="row text-center"> <!--en row som innehåller tre divar -->
+        <!-- Fördelar -->
+        <div class="col-md-4 mb-4"> <!--denna card tar 4/12 col och margin bottom-->
+          <div class="card shadow-sm h-100"> <!--class som presenterar card, har lagt till lite shadow, h-100 samma height för alla card-->
+            <div class="card-body">
+              <h5 class="text-success mb-3">Fördelar</h5> <!--ger titteln färg-->
+              <ul class="list-group list-group-flush">  <!--använt class för att ge style för card-->
+                <li class="list-group-item"> Lätt att använda</li>
+                <li class="list-group-item"> Responsiv design</li>
+                <li class="list-group-item"> Stort community</li>
+                <li class="list-group-item"> Många färdiga komponenter</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nackdelar -->
+        <div class="col-md-4 mb-4"> <!--samma design för andra och tredje card-->
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="text-danger mb-3">Nackdelar</h5>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item"> Kan kännas "standardiserad"</li>
+                <li class="list-group-item"> Kräver extra CSS för unik stil</li>
+                <li class="list-group-item"> Lite tung för små projekt</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Erfarenheter -->
+        <div class="col-md-4 mb-4">  
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="text-secondary mb-3">Erfarenheter</h5>
+              <p>
+                Jag tyckte att Bootstrap var lätt att förstå efter lite övning. 
+                Det sparar mycket tid och gör designen konsekvent. 
+                Dock tog det ett tag att förstå alla klasser.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+
+
+ <!--den ger containger margin top med 4-->
+  <div class="row g-4 ">  
+  <div class="col-12">   <!--den ger titteln hela row-->
+  <h2 class="text-center mb-4 text-primary fw-bold mt-5">Bootstrap form och tabell</h2>   <!--samma design för h2 som vi har använt tidigare med mer margin bottom -->
+  </div>
+
+    <!-- tabbelen-->
+   <div class="col-lg-6 mb-4 px-0" >  <!--col-lg-6: tar halva row vid large skärmar, vid mindre skärmar tar hela row automatiskt. mb-4:  margin-bottom-->
+   <h2 class="text-center mb-3 fs-5">lista av några komponinter i bootstrap</h2>
+
+  <table class="table table-striped  caption-top  text-center align-middle " >   <!--lite instruktion för design för tabbelen-->
+  <thead class="table-dark">  <!--design för thead för att visas i dark färg-->
+    <tr>
+      <th scope="col">#</th>  <!--den row som innehåller tittlar-->
+      <th scope="col">Komponent</th>
+      <th scope="col">Beskrivning</th>
+      <th scope="col">Användning</th>
+      <th scope="col">Svårighetsgrad</th> 
+    </tr>
+  </thead>
+  <tbody id="componentsTableBody">
+    <tr>
+      <th>1</th>
+      <td>Navbar</td>
+      <td>Navigeringsmeny i toppen av sidan</td>
+      <td>För att kunna navigera mellan sidor</td>
+      <td>Lätt</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Tabell</td>
+      <td>Används för att visa användarlistor</td>
+      <td>För att presentera data</td>
+      <td>Medel</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Formulär</td>
+      <td>Inmatningsfält, checkboxar, select-listor</td>
+      <td>För att samla användardata</td>
+      <td>Medel</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>John</td>
+      <td>Doe</td>
+      <td>@social</td>
+      <td>Lätt</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>Grid-system</td>
+      <td>Bootstrap’s flexboxbaserade layoutsystem</td>
+      <td>@För att skapa responsiv design</td>
+      <td>Lite svår</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+    <!-- form-->
+    <div class="col-lg-6  mb-4 px-5">   <!--den tar halva sidan vid large skärmar, har margin bottom och padding -->
+      <h2 class="text-center mb-3 fs-5">Lägg till ny komponent</h2>  <!--centera texten, margin bottom och font size-->
+
+    <form id="componentForm"  class="p-3 border rounded bg-light shadow-sm">     <!--padding, border, rounded, shadow och färg för form-->
+  <div class="mb-3"> <!-- för varje input har vi div och den har margin bottom 3/5-->  
+    <label for="component" class="form-label">Komponentens namn</label>   <!--form-label för font styling-->
+    <input type="text" class="form-control" id="component" placeholder="t.ex. Navbar"> <!-- form control ger bra design med bra padding-->
+  </div>
+
+  <div class="mb-3">
+    <label for="description" class="form-label">Beskrivning</label>
+    <textarea class="form-control" id="description" rows="2"></textarea>  <!-- form-control är viktigt class för design för input fält, tar två rader -->
+  </div>
+
+  <div class="mb-3">
+    <label for="usage" class="form-label">Användning</label>
+    <textarea class="form-control" id="usage" rows="1"></textarea> 
+  </div>
+
+  <div class="mb-3">
+    <label for="difficulty" class="form-label">Svårighetsgrad</label>
+    <select class="form-select" id="difficulty">    <!--design för select lista -->
+      <option>Lätt</option>
+      <option>Medel</option>
+      <option>Svår</option>
+    </select>
+  </div>
+
+  <div class="form-check mb-3"><!-- imput och label är bredvidd varandra, margin bottom 3/5 -->
+    <input class="form-check-input" type="checkbox" id="important">  <!-- ger den  stylling när man klickar på den-->
+    <label class="form-check-label" for="important">   <!--gör att texten är bredvidd checkbox på bra avstånd-->
+      Har använts i denna sida.
+    </label>
+  </div>
+ <div id="errorMsg" class="text-danger mb-2"></div>  <!-- desgin för error message-->
+  <button type="submit" class="btn btn-dark">Skicka</button>  <!--btn är den huvud class för button i bootstrap-->
+</form>
+
+    </div>
+  </div>
+</div>
+
+
+<script>
+  const form = document.getElementById("componentForm");   
+  const tableBody = document.getElementById("componentsTableBody");
+  const errorMsg = document.getElementById("errorMsg");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault(); // när man klickar på submit ska vi lägga till ny rad i tabellen och uppdatera inte sidan direct.
+    //läsa  värden från form
+    const component = document.getElementById("component").value.trim();
+    const description = document.getElementById("description").value.trim();
+    const usage = document.getElementById("usage").value.trim();
+    const difficulty = document.getElementById("difficulty").value;
+    const important = document.getElementById("important").checked;
+
+    // felmeddelande om checkbox är tomt.
+    if (!important) {
+      errorMsg.textContent = "Du måste markera att komponenten har använts på sidan!";
+      return;
+    }
+
+    // check if  andra fält är fyllda eller inte också   
+    if (!component || !description || !usage) {
+      errorMsg.textContent = "Alla fält måste fyllas i.";
+      return;
+    }
+
+    errorMsg.textContent = ""; // om alla värden är rätta ta bort gamla felmeddelande
+    
+    let nextNumber = 1;   //vi räcknar med att  nästa nummer är 1
+    const lastRow = tableBody.lastElementChild;  //läsa värden från sista rad i tabbelen
+    if (lastRow) {   //if tabellen är inte tom
+      const lastNumber = parseInt(lastRow.firstElementChild.textContent);   // omvandla värdet i lastNumber till nummer om den är text.
+      nextNumber = lastNumber + 1;  //lägg 1 sista nummer i tabellen.  
+    }
+
+    // skapa ny rad i tabbeln med tillagda värden
+    const newRow = document.createElement("tr");
+    newRow.innerHTML = `
+      <td>${nextNumber}</td>
+      <td>${component}</td>
+      <td>${description}</td>
+      <td>${usage}</td>
+      <td>${difficulty}</td>
+    `;
+
+    tableBody.appendChild(newRow); //lägga den nya raden sist i tabellen
+    form.reset(); // ta bort värden från input fälten i form efter tillagning av raden i tabellen.
+  });
+</script>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

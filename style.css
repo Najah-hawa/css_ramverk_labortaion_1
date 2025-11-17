@@ -1,0 +1,140 @@
+.navbar {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 0 1rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* CONTAINER */
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  /* Titel → vänster, länkar → höger */
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+/* TITLE */
+.nav-title {
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap:20px;       /* space mellan länkarna */
+  margin-left: 30px;
+}
+
+/* LINKS STYLE */
+.nav-links a {
+  color: #ddd;
+  text-decoration: none;
+  padding: 0.5rem 0;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* Active link */
+.nav-links .active {
+  color: #3b82f6;
+}
+
+
+
+/* Main content */
+main {
+  max-width: 768px;   
+  margin: 3rem auto 0;  
+  padding: 1.5rem;     
+  background-color: white; 
+  border-radius: 0.5rem;   /* rounded-lg */
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.1), 
+              0 4px 6px rgba(0, 0, 0, 0.1),
+              0 4px 6px rgba(0, 0, 0, 0.1),
+              0 4px 6px rgba(0, 0, 0, 0.1);
+              
+}
+
+/* H2 styling */
+main h2 {
+  font-size: 1.5rem;     
+  font-weight: 600;        
+  margin-bottom: 1rem;     
+}
+
+/* Paragraph styling */
+main p {
+  color: #4b5563;      
+  margin-bottom: 1.5rem; 
+}
+
+/* UL styling */
+main ul {
+  padding-left: 1.5rem; 
+  color: #4b5563;        
+  line-height: 1.75rem;  
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  margin-top: 3rem;      
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem; 
+  color: #6b7280;     
+}
+
+/*  (max 640px) */
+@media (max-width: 640px) {
+
+  /* Titel överst – länkar under */
+  .nav-container {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+    gap: 10px;
+  }
+
+  /* Titel centrerad */
+  .nav-title {
+    font-size: 18px;
+    text-align: center;
+    width: 100%;
+  }
+
+  /* NAV LINKS IN EN RAD UNDER TITELN */
+  .nav-links {
+    display: flex;
+    flex-direction: row;      /* Rad */
+    justify-content: center;  /* centrerad */
+    gap: 10px;                /* space mellan länkarna */
+    width: 100%;
+    margin-left: 0;
+    padding: 3px 0;
+  }
+
+  .nav-links a {
+    padding: 4px 2px;
+    font-size: 13px;
+    border: none;             /* inga streck */
+  }
+
+  /* Allmän text – smaller font for mobile */
+  body, p, li {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+
+
